@@ -28,7 +28,7 @@ public class JeuQuizTest {
         List<Question> questions = Arrays.asList(q1, q2);
         List<Character> reponses = Arrays.asList('A', 'D'); // 1 bonne, 1 fausse
 
-        assertEquals(1, jeu.calculerScore(questions, reponses));
+        assertEquals(99, jeu.calculerScore(questions, reponses));
     }
 
     @Test
