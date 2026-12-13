@@ -24,7 +24,7 @@ pipeline {
         stage('Deploiement Docker') {
             steps {
                 sh '''
-                    docker build -t devops-quiz:latest .
+                    docker build --no-cache -t devops-quiz:latest .
                     docker volume create quiz-scores || true
                     docker run --rm -v quiz-scores:/app/data devops-quiz:latest --test-auto
                 '''
